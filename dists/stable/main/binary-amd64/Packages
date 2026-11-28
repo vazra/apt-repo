@@ -1,13 +1,13 @@
 Package: simpledeploy
-Version: 1.4.7
+Version: 1.4.8
 Architecture: amd64
 Maintainer: Vazra <hello@vazra.dev>
-Installed-Size: 76298
-Filename: pool/main/s/simpledeploy/simpledeploy_1.4.7_linux_amd64.deb
-Size: 26929134
-MD5sum: e67447674b456be3c33afe599dc870fb
-SHA1: fe90ecc2f6764c3bc71a858ba4dd8074cb87485f
-SHA256: 23dcbbe05dd9bc33db7ffc21d3bfa20359c1c3735391bc98d81fd03c0781e83d
+Installed-Size: 76466
+Filename: pool/main/s/simpledeploy/simpledeploy_1.4.8_linux_amd64.deb
+Size: 26985094
+MD5sum: d6171c7444c1a08281d29dedd581a0ab
+SHA1: cf497a743b578b38fc2ed630983813bc9c31e452
+SHA256: 17219dd723f6410e12ca74d33c0f840488d43891bbc3fd1d9d1d9ed68ba2f00b
 Priority: optional
 Homepage: https://github.com/vazra/simpledeploy
 Description: Lightweight deployment manager for Docker Compose apps
